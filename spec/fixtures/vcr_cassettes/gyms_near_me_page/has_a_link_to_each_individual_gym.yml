@@ -23,36 +23,48 @@ http_interactions:
       Content-Type:
       - application/json; charset=utf-8
       Etag:
-      - W/"f847b53d7bd5e1443f3dcb024b75f61e"
+      - W/"ea558b137a72d10b916c8104f2e676dd"
       Nel:
       - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
       Report-To:
-      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=mw4%2BRzFl1QJnA3YNZWxRuWfy3w50zz4DXCAovDI2Kwo%3D\u0026sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6\u0026ts=1763224880"}],"max_age":3600}'
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=6bIgKmMVKcGZD8XiiWb26h%2BGnb6eGTPghG8iH6Stpec%3D\u0026sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6\u0026ts=1796154462"}],"max_age":3600}'
       Reporting-Endpoints:
-      - heroku-nel="https://nel.heroku.com/reports?s=mw4%2BRzFl1QJnA3YNZWxRuWfy3w50zz4DXCAovDI2Kwo%3D&sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6&ts=1763224880"
+      - heroku-nel="https://nel.heroku.com/reports?s=6bIgKmMVKcGZD8XiiWb26h%2BGnb6eGTPghG8iH6Stpec%3D&sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6&ts=1796154462"
       Server:
       - Heroku
       Via:
       - 1.1 heroku-router
+      X-Content-Type-Options:
+      - nosniff
+      X-Download-Options:
+      - noopen
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
       X-Request-Id:
-      - 2aedd0f5-6a21-ebae-5bd3-e56c072707da
+      - 2df0c487-b943-896d-bdd4-0d4001085362
       X-Runtime:
-      - '0.006213'
+      - '0.004689'
+      X-Xss-Protection:
+      - 1; mode=block
       Date:
-      - Sat, 15 Nov 2025 16:41:20 GMT
+      - Tue, 01 Dec 2026 19:47:42 GMT
       Content-Length:
-      - '814'
+      - '815'
     body:
       encoding: UTF-8
       string: '{"data":[{"id":"2","type":"user","attributes":{"email":"taylor.varoglu@gmail.com","google_id":"112620306165906709595","google_image_url":"https://lh3.googleusercontent.com/a/AGNmyxajYOILViSMytXRTd-2g_DKy9aVMWJ_M0A-E_gE=s96-c","zip_code":"80302","summary":"Hi
-        friend!!","goal":"Gain Muscle","availability_morning":true,"availability_afternoon":false,"availability_evening":true,"full_name":"Taylor
+        friend!!!","goal":"Gain Muscle","availability_morning":true,"availability_afternoon":false,"availability_evening":true,"full_name":"Taylor
         Varoglu"}},{"id":"4","type":"user","attributes":{"email":"alli.j.varoglu@gmail.com","google_id":"103649569578369516428","google_image_url":"https://lh3.googleusercontent.com/a/AGNmyxa57thf-8CUIvUYwFC87xcBHs_pVHNwWAbRSTI7=s96-c","zip_code":"80302","summary":"Stay
         healthy","goal":"Lose Weight","availability_morning":false,"availability_afternoon":false,"availability_evening":true,"full_name":"Alexandria
         Varoglu"}}]}'
-  recorded_at: Sat, 15 Nov 2025 16:41:20 GMT
+  recorded_at: Tue, 01 Dec 2026 19:47:42 GMT
 - request:
     method: get
-    uri: https://spotme-app-api.herokuapp.com/api/v1/gym_search?zip_code=80227
+    uri: https://spotme-app-api.herokuapp.com/api/v1/gym_search?zip_code=81230
     body:
       encoding: US-ASCII
       string: ''
@@ -73,182 +85,71 @@ http_interactions:
       Content-Type:
       - application/json; charset=utf-8
       Etag:
-      - W/"c2dc8ecd09ee4c1831ef5f58f500dc2e"
+      - W/"62fe79e1e806f6133488a95b81e818b7"
       Nel:
       - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
       Report-To:
-      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=mw4%2BRzFl1QJnA3YNZWxRuWfy3w50zz4DXCAovDI2Kwo%3D\u0026sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6\u0026ts=1763224880"}],"max_age":3600}'
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=6bIgKmMVKcGZD8XiiWb26h%2BGnb6eGTPghG8iH6Stpec%3D\u0026sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6\u0026ts=1796154462"}],"max_age":3600}'
       Reporting-Endpoints:
-      - heroku-nel="https://nel.heroku.com/reports?s=mw4%2BRzFl1QJnA3YNZWxRuWfy3w50zz4DXCAovDI2Kwo%3D&sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6&ts=1763224880"
+      - heroku-nel="https://nel.heroku.com/reports?s=6bIgKmMVKcGZD8XiiWb26h%2BGnb6eGTPghG8iH6Stpec%3D&sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6&ts=1796154462"
       Server:
       - Heroku
       Via:
       - 1.1 heroku-router
+      X-Content-Type-Options:
+      - nosniff
+      X-Download-Options:
+      - noopen
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
       X-Request-Id:
-      - b28e888f-edde-1411-ec8c-31b51a53a9c9
+      - a0a33a7e-dfc8-dbed-3529-3bb63f844118
       X-Runtime:
-      - '0.367074'
+      - '0.214145'
+      X-Xss-Protection:
+      - 1; mode=block
       Date:
-      - Sat, 15 Nov 2025 16:41:21 GMT
+      - Tue, 01 Dec 2026 19:47:42 GMT
       Transfer-Encoding:
       - chunked
     body:
       encoding: UTF-8
-      string: '{"data":[{"id":"k7FJbD1gnvZKyg2f4nLwgA","type":"gym","attributes":{"name":"Barnabas-Paul","address":"4560
-        South Balsom Way, Unit 2102, Denver, CO 80227","address_details":{"address1":"4560
-        South Balsom Way","address2":"Unit 2102","address3":"","city":"Denver","zip_code":"80227","country":"US","state":"CO"},"phone":"(800)
-        653-7042","gym_member_count":0}},{"id":"wq9ZKBEPwcYl-OrjL-kxFQ","type":"gym","attributes":{"name":"Fred
-        Fitness","address":"Lakewood, CO 80227","address_details":{"address1":null,"address2":null,"address3":null,"city":"Lakewood","zip_code":"80227","country":"US","state":"CO"},"phone":"","gym_member_count":0}},{"id":"GsWRqEopfNAQC2E9cXAhng","type":"gym","attributes":{"name":"Pure
-        X Fitness","address":"Denver, CO 80227","address_details":{"address1":null,"address2":null,"address3":"","city":"Denver","zip_code":"80227","country":"US","state":"CO"},"phone":"(720)
-        402-8595","gym_member_count":0}},{"id":"PgKY-X5NQEUxchReaTG5GA","type":"gym","attributes":{"name":"Swing
-        Doctor","address":"Lakewood, CO 80227","address_details":{"address1":null,"address2":null,"address3":"","city":"Lakewood","zip_code":"80227","country":"US","state":"CO"},"phone":"(303)
-        915-9969","gym_member_count":0}},{"id":"whFEoCGD0ZdXDc9yfisEmw","type":"gym","attributes":{"name":"Sound
-        Body Training","address":"Lakewood, CO 80227","address_details":{"address1":null,"address2":null,"address3":"","city":"Lakewood","zip_code":"80227","country":"US","state":"CO"},"phone":"(303)
-        916-9914","gym_member_count":0}},{"id":"BJBXzKYxQAXZKb5W6HrRnA","type":"gym","attributes":{"name":"Rishi''s
-        Community Yoga","address":"2750 S Wadsworth Blvd, Bldg D, Ste 202, Denver,
-        CO 80227","address_details":{"address1":"2750 S Wadsworth Blvd","address2":"Bldg
-        D, Ste 202","address3":"","city":"Denver","zip_code":"80227","country":"US","state":"CO"},"phone":"(303)
-        601-0789","gym_member_count":1}},{"id":"lWK7AveG3T0ZkuhMuYEVsw","type":"gym","attributes":{"name":"Welcyon
-        Fitness After 50 - Lakewood","address":"3140 S Wadsworth Blvd, Ste 120, Lakewood,
-        CO 80227","address_details":{"address1":"3140 S Wadsworth Blvd","address2":"Ste
-        120","address3":"","city":"Lakewood","zip_code":"80227","country":"US","state":"CO"},"phone":"(720)
-        210-9342","gym_member_count":0}},{"id":"BsT2MaKE-ktPu5L-LWVS1g","type":"gym","attributes":{"name":"The
-        Rock","address":"3225 S Wadsworth Blvd, Unit S, Lakewood, CO 80227","address_details":{"address1":"3225
-        S Wadsworth Blvd","address2":"Unit S","address3":null,"city":"Lakewood","zip_code":"80227","country":"US","state":"CO"},"phone":"(303)
-        984-4889","gym_member_count":0}},{"id":"y3eSFs3GexPIS25tqtc08Q","type":"gym","attributes":{"name":"MPower
-        Dance Studio","address":"3265 S Wadsworth Blvd, Unit H, Lakewood, CO 80227","address_details":{"address1":"3265
-        S Wadsworth Blvd","address2":"Unit H","address3":"","city":"Lakewood","zip_code":"80227","country":"US","state":"CO"},"phone":"(720)
-        206-8150","gym_member_count":0}},{"id":"hZkoTYYun1LpDy-pe4Gujg","type":"gym","attributes":{"name":"Planet
-        Fitness","address":"3265 S Wadsworth Blvd, Lakewood, CO 80227","address_details":{"address1":"3265
-        S Wadsworth Blvd","address2":"","address3":null,"city":"Lakewood","zip_code":"80227","country":"US","state":"CO"},"phone":"(303)
-        985-8888","gym_member_count":0}},{"id":"iuXjK9j1Q3MHf8kXT3tXRg","type":"gym","attributes":{"name":"Seo''s
-        Martial Arts Academy","address":"3255 S Wadsworth Blvd, Lakewood, CO 80227","address_details":{"address1":"3255
-        S Wadsworth Blvd","address2":null,"address3":null,"city":"Lakewood","zip_code":"80227","country":"US","state":"CO"},"phone":"(303)
-        948-4466","gym_member_count":0}},{"id":"-dSBBizygDjlbL2fWF-mbg","type":"gym","attributes":{"name":"Burn
-        Boot Camp - Bear Creek","address":"3333 S Wadsworth Blvd, Unit A-111, Lakewood,
-        CO 80227","address_details":{"address1":"3333 S Wadsworth Blvd","address2":"Unit
-        A-111","address3":"","city":"Lakewood","zip_code":"80227","country":"US","state":"CO"},"phone":"(720)
-        920-9746","gym_member_count":0}},{"id":"bNo9nUZH1bku6RdFXbzr_w","type":"gym","attributes":{"name":"ATA
-        Taekwondo Center","address":"3234 S Wadsworth Blvd, Lakewood, CO 80227","address_details":{"address1":"3234
-        S Wadsworth Blvd","address2":"","address3":"","city":"Lakewood","zip_code":"80227","country":"US","state":"CO"},"phone":"(303)
-        985-1815","gym_member_count":0}},{"id":"jfFVThwUh7r6nJMPDO_YVQ","type":"gym","attributes":{"name":"Global
-        Shot Doctor","address":"2318 S Hoyt St, Denver, CO 80227","address_details":{"address1":"2318
-        S Hoyt St","address2":"","address3":"","city":"Denver","zip_code":"80227","country":"US","state":"CO"},"phone":"(303)
-        988-9683","gym_member_count":0}},{"id":"xTWx3zsFHim7sbPfCMjX8Q","type":"gym","attributes":{"name":"Arthur
-        Murray Dance Studio","address":"3355 S Yarrow, Ste E-125, Lakewood, CO 80227","address_details":{"address1":"3355
-        S Yarrow","address2":"Ste E-125","address3":"","city":"Lakewood","zip_code":"80227","country":"US","state":"CO"},"phone":"(303)
-        987-2444","gym_member_count":0}},{"id":"kDEJryMFoLftUmN1lF8oFw","type":"gym","attributes":{"name":"Ata
-        Martial Arts - Lakewood","address":"3355 S Yarrow St, Ste E-117, Lakewood,
-        CO 80227","address_details":{"address1":"3355 S Yarrow St","address2":"Ste
-        E-117","address3":"","city":"Lakewood","zip_code":"80227","country":"US","state":"CO"},"phone":"(303)
-        985-1815","gym_member_count":0}},{"id":"mwVz1h_a-q6HYKFGWr-ezA","type":"gym","attributes":{"name":"The
-        Sanctuary Brazilian JiuJitsu and Fitness","address":"3355 S Wadsworth Blvd,
-        Unit F109, Lakewood, CO 80227","address_details":{"address1":"3355 S Wadsworth
-        Blvd","address2":"Unit F109","address3":"","city":"Lakewood","zip_code":"80227","country":"US","state":"CO"},"phone":"(720)
-        383-1617","gym_member_count":0}},{"id":"AlUJKAnzTr3ww3158hiexQ","type":"gym","attributes":{"name":"Colorado
-        Krav Maga","address":"1957 S Wadsworth, Lakewood, CO 80227","address_details":{"address1":"1957
-        S Wadsworth","address2":null,"address3":"","city":"Lakewood","zip_code":"80227","country":"US","state":"CO"},"phone":"(303)
-        984-1957","gym_member_count":0}},{"id":"ZssCKLtEYsHIoH-sxBymHA","type":"gym","attributes":{"name":"Rios
-        Martial Arts","address":"8024 W Jewell Ave, Lakewood, CO 80232","address_details":{"address1":"8024
-        W Jewell Ave","address2":"","address3":"","city":"Lakewood","zip_code":"80232","country":"US","state":"CO"},"phone":"","gym_member_count":0}},{"id":"asKiPqIk_T2_TiCe0d9BMQ","type":"gym","attributes":{"name":"Inocence
-        Dance \u0026 Fitness","address":"7625 W Hampton Ave, Lakewood, CO 80227","address_details":{"address1":"7625
-        W Hampton Ave","address2":null,"address3":null,"city":"Lakewood","zip_code":"80227","country":"US","state":"CO"},"phone":"(720)
-        429-6620","gym_member_count":0}},{"id":"8jrybexAPItvnDWDkdKJLw","type":"gym","attributes":{"name":"Shine
-        Ayurveda","address":"7596 W Jewell Ave, Ste 303, Denver, CO 80232","address_details":{"address1":"7596
-        W Jewell Ave","address2":"Ste 303","address3":"","city":"Denver","zip_code":"80232","country":"US","state":"CO"},"phone":"(803)
-        446-4331","gym_member_count":0}},{"id":"zDCVsjiiEfN5sP7hNT_6tA","type":"gym","attributes":{"name":"Denver
-        Karate Academy","address":"7857 W Jewell Ave, Lakewood, CO 80232","address_details":{"address1":"7857
-        W Jewell Ave","address2":"","address3":"","city":"Lakewood","zip_code":"80232","country":"US","state":"CO"},"phone":"(303)
-        934-2988","gym_member_count":0}},{"id":"LfXFzi5K3MuRChnw5pkYHQ","type":"gym","attributes":{"name":"SassiFit
-        Dance Fitness","address":"1978 S Garrison St, Lakewood, CO 80227","address_details":{"address1":"1978
-        S Garrison St","address2":null,"address3":"","city":"Lakewood","zip_code":"80227","country":"US","state":"CO"},"phone":"(720)
-        435-6689","gym_member_count":0}},{"id":"zNyOekS4Q2p4pFACYT_igg","type":"gym","attributes":{"name":"Aerobic
-        Fitness Body","address":"3239 So Newland St, Denver, CO 80227","address_details":{"address1":"3239
-        So Newland St","address2":null,"address3":"","city":"Denver","zip_code":"80227","country":"US","state":"CO"},"phone":"(303)
-        249-5930","gym_member_count":0}},{"id":"5bDgDRasg-0EdO2UPnWuEw","type":"gym","attributes":{"name":"Flo
-        Life BJJ+","address":"9191 W Jewell Ave, Lakewood, CO 80232","address_details":{"address1":"9191
-        W Jewell Ave","address2":null,"address3":"","city":"Lakewood","zip_code":"80232","country":"US","state":"CO"},"phone":"(720)
-        665-4035","gym_member_count":0}},{"id":"nTsHN8SToSa8jg20Y5_0xQ","type":"gym","attributes":{"name":"Bjj
-        Grounds","address":"9191 W Jewell Ave, Denver, CO 80232","address_details":{"address1":"9191
-        W Jewell Ave","address2":null,"address3":"","city":"Denver","zip_code":"80232","country":"US","state":"CO"},"phone":"(303)
-        819-9201","gym_member_count":0}},{"id":"w5EyHSLwz_aTaofpT9Gl9Q","type":"gym","attributes":{"name":"Pilates
-        Plus","address":"2598 S Lewis Way, Unit A, Lakewood, CO 80227","address_details":{"address1":"2598
-        S Lewis Way","address2":"Unit A","address3":"","city":"Lakewood","zip_code":"80227","country":"US","state":"CO"},"phone":"(303)
-        989-4100","gym_member_count":0}},{"id":"fs9z52OfPzLxpq9LkyRCzg","type":"gym","attributes":{"name":"F45
-        Training Green Mountain","address":"2585 S Lewis Way, Denver, CO 80227","address_details":{"address1":"2585
-        S Lewis Way","address2":"","address3":null,"city":"Denver","zip_code":"80227","country":"US","state":"CO"},"phone":"(720)
-        594-0124","gym_member_count":0}},{"id":"2t9pdjQ0c1RbXEJzibFxmA","type":"gym","attributes":{"name":"Lakewood
-        Fitness \u0026 Massage","address":"1880 S Pierce St, Ste 17B, Lakewood, CO
-        80232","address_details":{"address1":"1880 S Pierce St","address2":"Ste 17B","address3":"","city":"Lakewood","zip_code":"80232","country":"US","state":"CO"},"phone":"(303)
-        356-4910","gym_member_count":0}},{"id":"qTbwGQM_TCO2iZk8ON6jsQ","type":"gym","attributes":{"name":"Lakewood
-        Fitness and Massage","address":"1880 S Pierce St, Lakewood, CO 80232","address_details":{"address1":"1880
-        S Pierce St","address2":null,"address3":"","city":"Lakewood","zip_code":"80232","country":"US","state":"CO"},"phone":"(303)
-        349-1380","gym_member_count":0}},{"id":"6zfuMhQ0Q9CQSS_6-yW03w","type":"gym","attributes":{"name":"Fitness
-        Solutions by Jess","address":"Lakewood, CO 80232","address_details":{"address1":null,"address2":null,"address3":"","city":"Lakewood","zip_code":"80232","country":"US","state":"CO"},"phone":"(720)
-        339-3049","gym_member_count":0}},{"id":"4uSMExlyy8a1FsSbR62sPg","type":"gym","attributes":{"name":"Fluid
-        Fusion","address":"Lakewood, CO 80232","address_details":{"address1":"","address2":"","address3":"","city":"Lakewood","zip_code":"80232","country":"US","state":"CO"},"phone":"(303)
-        623-3179","gym_member_count":0}},{"id":"SKsXhIk_xlCZO3RhUygw6g","type":"gym","attributes":{"name":"Gentle
-        Winds and Hands","address":"Lakewood, CO 80232","address_details":{"address1":"","address2":"","address3":"","city":"Lakewood","zip_code":"80232","country":"US","state":"CO"},"phone":"(720)
-        939-1723","gym_member_count":0}},{"id":"y-2NJfVIWQEwHjtWlkqP4w","type":"gym","attributes":{"name":"CK
-        Health and Wellness","address":"Denver, CO 80232","address_details":{"address1":null,"address2":null,"address3":"","city":"Denver","zip_code":"80232","country":"US","state":"CO"},"phone":"(720)
-        429-8904","gym_member_count":0}},{"id":"GEY_itNFmyT124gj24JjnA","type":"gym","attributes":{"name":"Shane
-        Keri Dance","address":"1466 S Wadsworth Blvd, Lakewood, CO 80232","address_details":{"address1":"1466
-        S Wadsworth Blvd","address2":"","address3":null,"city":"Lakewood","zip_code":"80232","country":"US","state":"CO"},"phone":"(720)
-        299-1228","gym_member_count":0}},{"id":"VSN5ERBi2CWdVsnZKHDYGw","type":"gym","attributes":{"name":"Step
-        In Style","address":"1466 S Wadsworth Blvd, Lakewood, CO 80232","address_details":{"address1":"1466
-        S Wadsworth Blvd","address2":"","address3":"","city":"Lakewood","zip_code":"80232","country":"US","state":"CO"},"phone":"(720)
-        517-7386","gym_member_count":0}},{"id":"CORIddkNzPMqpaV6wAO2Qg","type":"gym","attributes":{"name":"5280
-        Karate Academy Foundation","address":"10815 W Jewell Ave, Ste G, Lakewood,
-        CO 80232","address_details":{"address1":"10815 W Jewell Ave","address2":"Ste
-        G","address3":"","city":"Lakewood","zip_code":"80232","country":"US","state":"CO"},"phone":"(303)
-        986-5468","gym_member_count":0}},{"id":"03x9e3I9NrGwZNOoB5eyxw","type":"gym","attributes":{"name":"Rhyno''s
-        Peoples Kenpo Karate","address":"2199 S Sheridan Blvd, Denver, CO 80227","address_details":{"address1":"2199
-        S Sheridan Blvd","address2":null,"address3":"","city":"Denver","zip_code":"80227","country":"US","state":"CO"},"phone":"(303)
-        886-1376","gym_member_count":0}},{"id":"g9PorgMAaJgdmaemPq29xA","type":"gym","attributes":{"name":"Yosvel''s
-        Taekwondo Academy","address":"1295 S Reed St, Lakewood, CO 80232","address_details":{"address1":"1295
-        S Reed St","address2":null,"address3":"","city":"Lakewood","zip_code":"80232","country":"US","state":"CO"},"phone":"(720)
-        416-6307","gym_member_count":0}},{"id":"dwusSox054XxvdtFHvjLDw","type":"gym","attributes":{"name":"Venture
-        Martial Arts - Lakewood","address":"11078 W Jewell Ave, Ste B, Lakewood, CO
-        80232","address_details":{"address1":"11078 W Jewell Ave","address2":"Ste
-        B","address3":"","city":"Lakewood","zip_code":"80232","country":"US","state":"CO"},"phone":"(303)
-        968-5500","gym_member_count":0}},{"id":"PEUIaN_77pzbtgQ5LapPTA","type":"gym","attributes":{"name":"Salamba
-        Therapeutics","address":"2944 South Zurich Ct, Denver, CO 80236","address_details":{"address1":"2944
-        South Zurich Ct","address2":"","address3":null,"city":"Denver","zip_code":"80236","country":"US","state":"CO"},"phone":"(720)
-        495-1795","gym_member_count":0}},{"id":"m2r-plZskJ9h_ln6dnIrLg","type":"gym","attributes":{"name":"VASA
-        Fitness - Denver","address":"1955 S Sheridan Blvd, Denver, CO 80227","address_details":{"address1":"1955
-        S Sheridan Blvd","address2":null,"address3":"","city":"Denver","zip_code":"80227","country":"US","state":"CO"},"phone":"(303)
-        985-8272","gym_member_count":0}},{"id":"3CIO2aJshjn1IBcbWcn8Vw","type":"gym","attributes":{"name":"TIS
-        Fitness Systems","address":"6100 W Mansfield Ave, Ste 31, Denver, CO 80235","address_details":{"address1":"6100
-        W Mansfield Ave","address2":"Ste 31","address3":null,"city":"Denver","zip_code":"80235","country":"US","state":"CO"},"phone":"(815)
-        904-0133","gym_member_count":0}},{"id":"XRLuul22I6-7ZTCFQMwbfQ","type":"gym","attributes":{"name":"Soul
-        Journey Health","address":"1075 S Yukon St, Ste 120, Lakewood, CO 80226","address_details":{"address1":"1075
-        S Yukon St","address2":"Ste 120","address3":null,"city":"Lakewood","zip_code":"80226","country":"US","state":"CO"},"phone":"(720)
-        519-1548","gym_member_count":0}},{"id":"nBw5ptq7W9OpC7C0Fa8upw","type":"gym","attributes":{"name":"Xpress
-        Fitness Trainning","address":"1057 S Wadsworth Blvd, Ste 10, Lakewood, CO
-        80226","address_details":{"address1":"1057 S Wadsworth Blvd","address2":"Ste
-        10","address3":null,"city":"Lakewood","zip_code":"80226","country":"US","state":"CO"},"phone":"(303)
-        987-1045","gym_member_count":0}},{"id":"Tlpgq3uyAqRNxMtSpsJVhQ","type":"gym","attributes":{"name":"Davita
-        Denver Acutes","address":"1057 S Wadsworth Blvd, Lakewood, CO 80226","address_details":{"address1":"1057
-        S Wadsworth Blvd","address2":"","address3":"","city":"Lakewood","zip_code":"80226","country":"US","state":"CO"},"phone":"(303)
-        761-6696","gym_member_count":0}},{"id":"mRjQmf7JNkTGgcJXySftSg","type":"gym","attributes":{"name":"Body
-        \u0026 Brain - Lakewood","address":"1535 S Kipling Pkwy, Unit M, Lakewood,
-        CO 80232","address_details":{"address1":"1535 S Kipling Pkwy","address2":"Unit
-        M","address3":"","city":"Lakewood","zip_code":"80232","country":"US","state":"CO"},"phone":"(303)
-        948-5500","gym_member_count":0}},{"id":"tlXokHTl53TZci9jBRHJRA","type":"gym","attributes":{"name":"Southwest-Chatfield
-        Branch YMCA","address":"5181 W Kenyon Ave, Denver, CO 80236","address_details":{"address1":"5181
-        W Kenyon Ave","address2":"","address3":"","city":"Denver","zip_code":"80236","country":"US","state":"CO"},"phone":"(720)
-        524-2700","gym_member_count":0}},{"id":"1iwDe--QlUAp1jzmOD-NBw","type":"gym","attributes":{"name":"United
-        Studios of Self Defense","address":"1555 S Kipling Pkwy, Unit E, Lakewood,
-        CO 80232","address_details":{"address1":"1555 S Kipling Pkwy","address2":"Unit
-        E","address3":"","city":"Lakewood","zip_code":"80232","country":"US","state":"CO"},"phone":"(303)
-        989-7050","gym_member_count":0}},{"id":"zGNwwiBAF7k5u946AwfplQ","type":"gym","attributes":{"name":"Aqua
-        Star Swim Lessons","address":"4625 W Warren Ave, Denver, CO 80219","address_details":{"address1":"4625
-        W Warren Ave","address2":null,"address3":"","city":"Denver","zip_code":"80219","country":"US","state":"CO"},"phone":"(303)
-        568-9192","gym_member_count":0}}]}'
-  recorded_at: Sat, 15 Nov 2025 16:41:21 GMT
+      string: '{"data":[{"id":"XXiZFAnH833EL2lqXI_e6g","type":"gym","attributes":{"name":"CrossFit
+        Gunnison","address":"808 Rio Grande Ave, Gunnison, CO 81230","address_details":{"address1":"808
+        Rio Grande Ave","address2":"","address3":"","city":"Gunnison","zip_code":"81230","country":"US","state":"CO"},"phone":"(970)
+        819-7163","gym_member_count":0}},{"id":"X29mruwmp-BhQ2kpU1ouTA","type":"gym","attributes":{"name":"Sanctuary
+        Somatics","address":"513 S Main St, Ste E, Gunnison, CO 81230","address_details":{"address1":"513
+        S Main St","address2":"Ste E","address3":"","city":"Gunnison","zip_code":"81230","country":"US","state":"CO"},"phone":"(970)
+        209-6587","gym_member_count":0}},{"id":"8AN4F93DMRo4nzX50wYgiA","type":"gym","attributes":{"name":"Colorado
+        Fitness","address":"405 W Tomichi Ave, Ste 2, Gunnison, CO 81230","address_details":{"address1":"405
+        W Tomichi Ave","address2":"Ste 2","address3":"","city":"Gunnison","zip_code":"81230","country":"US","state":"CO"},"phone":"(970)
+        641-3375","gym_member_count":0}},{"id":"6XhVeQneWr654rI7ZVEk5w","type":"gym","attributes":{"name":"CB
+        South Fitness","address":"310 Elcho Ave Unit, Ste 1, Crested Butte, CO 81224","address_details":{"address1":"310
+        Elcho Ave Unit","address2":"Ste 1","address3":"","city":"Crested Butte","zip_code":"81224","country":"US","state":"CO"},"phone":"(970)
+        765-7009","gym_member_count":0}},{"id":"bptOU_-HW9Fh9ll7liG9Ew","type":"gym","attributes":{"name":"The
+        Club At Crested Butte","address":"385 Country Club Dr, Crested Butte, CO 81224","address_details":{"address1":"385
+        Country Club Dr","address2":"","address3":"","city":"Crested Butte","zip_code":"81224","country":"US","state":"CO"},"phone":"(970)
+        349-8601","gym_member_count":0}},{"id":"8Gk2pVUtlz3v4zdPAnAJVA","type":"gym","attributes":{"name":"Crested
+        Butte CrossFit","address":"311 6th St, Crested Butte, CO 81224","address_details":{"address1":"311
+        6th St","address2":"","address3":"","city":"Crested Butte","zip_code":"81224","country":"US","state":"CO"},"phone":"(970)
+        349-6445","gym_member_count":0}},{"id":"PSFjdbsZm-rVH9xX2VP7pw","type":"gym","attributes":{"name":"CB
+        Community Yoga Coop","address":"507 Maroon Ave, Crested Butte Center, Crested
+        Butte, CO 81224","address_details":{"address1":"507 Maroon Ave","address2":"","address3":"Crested
+        Butte Center","city":"Crested Butte","zip_code":"81224","country":"US","state":"CO"},"phone":"","gym_member_count":0}},{"id":"fIXUcUiEOPc-x_uscea_xA","type":"gym","attributes":{"name":"Belay
+        Expeditions","address":"231 Silver St, Ste 7, Lake City, CO 81235","address_details":{"address1":"231
+        Silver St","address2":"Ste 7","address3":"","city":"Lake City","zip_code":"81235","country":"US","state":"CO"},"phone":"(385)
+        498-2761","gym_member_count":0}},{"id":"ToXMzCpwx_eo8aIqZV95wQ","type":"gym","attributes":{"name":"Crested
+        Butte Physiotherapy","address":"80 Buckley Dr, Unit 2A, Crested Butte, CO
+        81224","address_details":{"address1":"80 Buckley Dr","address2":"Unit 2A","address3":"","city":"Crested
+        Butte","zip_code":"81224","country":"US","state":"CO"},"phone":"(970) 349-2817","gym_member_count":0}}]}'
+  recorded_at: Tue, 01 Dec 2026 19:47:42 GMT
 - request:
     method: get
-    uri: https://spotme-app-api.herokuapp.com/api/v1/gym_search/BJBXzKYxQAXZKb5W6HrRnA
+    uri: https://spotme-app-api.herokuapp.com/api/v1/gym_search/bptOU_-HW9Fh9ll7liG9Ew
     body:
       encoding: US-ASCII
       string: ''
@@ -269,33 +170,44 @@ http_interactions:
       Content-Type:
       - application/json; charset=utf-8
       Etag:
-      - W/"3633805326bf9e30dc77a852cdc08a63"
+      - W/"a6badc8fe6da5c1928e7596e3296a5d2"
       Nel:
       - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
       Report-To:
-      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=juFXLkgKbG2Cy2Ebkq4ZbSBf59z6TIbDFFz6HrRelTU%3D\u0026sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6\u0026ts=1763224881"}],"max_age":3600}'
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=6bIgKmMVKcGZD8XiiWb26h%2BGnb6eGTPghG8iH6Stpec%3D\u0026sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6\u0026ts=1796154462"}],"max_age":3600}'
       Reporting-Endpoints:
-      - heroku-nel="https://nel.heroku.com/reports?s=juFXLkgKbG2Cy2Ebkq4ZbSBf59z6TIbDFFz6HrRelTU%3D&sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6&ts=1763224881"
+      - heroku-nel="https://nel.heroku.com/reports?s=6bIgKmMVKcGZD8XiiWb26h%2BGnb6eGTPghG8iH6Stpec%3D&sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6&ts=1796154462"
       Server:
       - Heroku
       Via:
       - 1.1 heroku-router
+      X-Content-Type-Options:
+      - nosniff
+      X-Download-Options:
+      - noopen
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
       X-Request-Id:
-      - 45bb87c9-edb1-c30c-954c-651a586d507f
+      - cfd8b602-62ff-6eb3-dc3d-37e5ae6dafb0
       X-Runtime:
-      - '0.178145'
+      - '0.113397'
+      X-Xss-Protection:
+      - 1; mode=block
       Date:
-      - Sat, 15 Nov 2025 16:41:21 GMT
+      - Tue, 01 Dec 2026 19:47:43 GMT
       Content-Length:
-      - '376'
+      - '357'
     body:
       encoding: UTF-8
-      string: '{"data":{"id":"BJBXzKYxQAXZKb5W6HrRnA","type":"gym","attributes":{"name":"Rishi''s
-        Community Yoga","address":"2750 S Wadsworth Blvd, Bldg D, Ste 202, Denver,
-        CO 80227","address_details":{"address1":"2750 S Wadsworth Blvd","address2":"Bldg
-        D, Ste 202","address3":"","city":"Denver","zip_code":"80227","country":"US","state":"CO"},"phone":"(303)
-        601-0789","gym_member_count":1}}}'
-  recorded_at: Sat, 15 Nov 2025 16:41:21 GMT
+      string: '{"data":{"id":"bptOU_-HW9Fh9ll7liG9Ew","type":"gym","attributes":{"name":"The
+        Club At Crested Butte","address":"385 Country Club Dr, Crested Butte, CO 81224","address_details":{"address1":"385
+        Country Club Dr","address2":"","address3":"","city":"Crested Butte","zip_code":"81224","country":"US","state":"CO"},"phone":"(970)
+        349-8601","gym_member_count":0}}}'
+  recorded_at: Tue, 01 Dec 2026 19:47:43 GMT
 - request:
     method: get
     uri: https://spotme-app-api.herokuapp.com/api/v1/users/1/gym_memberships
@@ -319,25 +231,37 @@ http_interactions:
       Content-Type:
       - application/json; charset=utf-8
       Etag:
-      - W/"7902eff88a1404d84597535727011141"
+      - W/"08f4356647d51f3592ddfd17da26c0db"
       Nel:
       - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
       Report-To:
-      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=juFXLkgKbG2Cy2Ebkq4ZbSBf59z6TIbDFFz6HrRelTU%3D\u0026sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6\u0026ts=1763224881"}],"max_age":3600}'
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=MERcjhVa0XVsVSEewRawPnt%2ByN5xe4v3FGypP%2BGFvTg%3D\u0026sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6\u0026ts=1796154463"}],"max_age":3600}'
       Reporting-Endpoints:
-      - heroku-nel="https://nel.heroku.com/reports?s=juFXLkgKbG2Cy2Ebkq4ZbSBf59z6TIbDFFz6HrRelTU%3D&sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6&ts=1763224881"
+      - heroku-nel="https://nel.heroku.com/reports?s=MERcjhVa0XVsVSEewRawPnt%2ByN5xe4v3FGypP%2BGFvTg%3D&sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6&ts=1796154463"
       Server:
       - Heroku
       Via:
       - 1.1 heroku-router
+      X-Content-Type-Options:
+      - nosniff
+      X-Download-Options:
+      - noopen
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
       X-Request-Id:
-      - '08d37116-1f3b-78d3-90de-70c6e36512a6'
+      - 9e3fa9da-daba-3f3a-9435-bf93ba8ae6f4
       X-Runtime:
-      - '1.249390'
+      - '0.699178'
+      X-Xss-Protection:
+      - 1; mode=block
       Date:
-      - Sat, 15 Nov 2025 16:41:23 GMT
+      - Tue, 01 Dec 2026 19:47:43 GMT
       Content-Length:
-      - '1414'
+      - '1983'
     body:
       encoding: UTF-8
       string: '{"data":[{"id":"1","type":"gym_membership","attributes":{"user_id":1,"yelp_gym_id":"3uDPhomf9Ik_CebjtpCcvQ","gym_name":"24
@@ -347,13 +271,16 @@ http_interactions:
         Denver, CO 80227","address_details":{"address1":"2750 S Wadsworth Blvd","address2":"Bldg
         D, Ste 202","address3":"","city":"Denver","zip_code":"80227","country":"US","state":"CO"}}},{"id":"24","type":"gym_membership","attributes":{"user_id":1,"yelp_gym_id":"P1jMOLxPXUObfl-W1Tz7tw","gym_name":"barre3"},"meta":{"address":"3150
         E Ray Rd, Ste 112, Gilbert, AZ 85296","address_details":{"address1":"3150
-        E Ray Rd","address2":"Ste 112","address3":null,"city":"Gilbert","zip_code":"85296","country":"US","state":"AZ"}}},{"id":"42","type":"gym_membership","attributes":{"user_id":1,"yelp_gym_id":"AWNHi1TdBlMrTtKP6Zt4EA","gym_name":"Unstoppable
-        Martial Arts"},"meta":{"address":"1534 E Ray Rd, Ste 109, Gilbert, AZ 85296","address_details":{"address1":"1534
-        E Ray Rd","address2":"Ste 109","address3":"","city":"Gilbert","zip_code":"85296","country":"US","state":"AZ"}}}]}'
-  recorded_at: Sat, 15 Nov 2025 16:41:23 GMT
+        E Ray Rd","address2":"Ste 112","address3":"","city":"Gilbert","zip_code":"85296","country":"US","state":"AZ"}}},{"id":"190","type":"gym_membership","attributes":{"user_id":1,"yelp_gym_id":"c2jzsndq8brvn9fbckeec2","gym_name":"Planet
+        Fitness"},"meta":{"address":null,"address_details":{}}},{"id":"52","type":"gym_membership","attributes":{"user_id":1,"yelp_gym_id":"AWNHi1TdBlMrTtKP6Zt4EA","gym_name":"Unstoppable
+        Martial Arts"},"meta":{"address":null,"address_details":{}}},{"id":"125","type":"gym_membership","attributes":{"user_id":1,"yelp_gym_id":"rbGY19EnYQRFbwhUTzVl8g","gym_name":"Planet
+        Fitness"},"meta":{"address":null,"address_details":{}}},{"id":"160","type":"gym_membership","attributes":{"user_id":1,"yelp_gym_id":"XCz7XazGceiF359REMk2tA","gym_name":"BodyFuzion
+        Transformation Center"},"meta":{"address":null,"address_details":{}}},{"id":"293","type":"gym_membership","attributes":{"user_id":1,"yelp_gym_id":"Y9s1gc52-HfC04HnFn85xw","gym_name":"Gilbert
+        Martial Arts Center"},"meta":{"address":null,"address_details":{}}}]}'
+  recorded_at: Tue, 01 Dec 2026 19:47:43 GMT
 - request:
     method: get
-    uri: https://spotme-app-api.herokuapp.com/api/v1/gym_memberships/users?yelp_gym_id=BJBXzKYxQAXZKb5W6HrRnA
+    uri: https://spotme-app-api.herokuapp.com/api/v1/gym_memberships/users?yelp_gym_id=bptOU_-HW9Fh9ll7liG9Ew
     body:
       encoding: US-ASCII
       string: ''
@@ -374,167 +301,39 @@ http_interactions:
       Content-Type:
       - application/json; charset=utf-8
       Etag:
-      - W/"c1c3df8ae2e6e560c78a2f0e102ad3f5"
+      - W/"1b40dd3a532cd5d8e6f14dc133b2138d"
       Nel:
       - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
       Report-To:
-      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=itR8lt7Q3PkFjY8O7WVNiGZENXLd9f8b%2BfO%2B6oL27lc%3D\u0026sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6\u0026ts=1763224883"}],"max_age":3600}'
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=XDDHQ7a8K17IhC4qrW97%2BfPpVFDF4uJ6jYOQmU2xc8c%3D\u0026sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6\u0026ts=1796154464"}],"max_age":3600}'
       Reporting-Endpoints:
-      - heroku-nel="https://nel.heroku.com/reports?s=itR8lt7Q3PkFjY8O7WVNiGZENXLd9f8b%2BfO%2B6oL27lc%3D&sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6&ts=1763224883"
+      - heroku-nel="https://nel.heroku.com/reports?s=XDDHQ7a8K17IhC4qrW97%2BfPpVFDF4uJ6jYOQmU2xc8c%3D&sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6&ts=1796154464"
       Server:
       - Heroku
       Via:
       - 1.1 heroku-router
+      X-Content-Type-Options:
+      - nosniff
+      X-Download-Options:
+      - noopen
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Permitted-Cross-Domain-Policies:
+      - none
       X-Request-Id:
-      - 464bcec8-9c1e-be88-788a-f5a5b26a62cf
+      - 0c6894ca-2b2a-b1da-244b-a914584fb917
       X-Runtime:
-      - '0.005932'
+      - '0.005024'
+      X-Xss-Protection:
+      - 1; mode=block
       Date:
-      - Sat, 15 Nov 2025 16:41:23 GMT
+      - Tue, 01 Dec 2026 19:47:44 GMT
       Content-Length:
-      - '430'
+      - '41'
     body:
       encoding: UTF-8
-      string: '{"data":[{"id":"1","type":"user","attributes":{"email":"tayz44@gmail.com","google_id":"101912462697049277959","google_image_url":"https://lh3.googleusercontent.com/a/AGNmyxY8jq2Y2Xu0yJyh--ARjG5om-JB_iwBV06UVibcJQ=s96-c","zip_code":"85296","summary":"Let''s
-        get swoll!!","goal":"Gain Muscle","availability_morning":true,"availability_afternoon":true,"availability_evening":true,"full_name":"Taylor"}}],"meta":{"gym_member_count":1}}'
-  recorded_at: Sat, 15 Nov 2025 16:41:23 GMT
-- request:
-    method: get
-    uri: https://spotme-app-api.herokuapp.com/api/v1/gym_memberships/users?yelp_gym_id=BJBXzKYxQAXZKb5W6HrRnA
-    body:
-      encoding: US-ASCII
-      string: ''
-    headers:
-      User-Agent:
-      - Faraday v1.10.4
-      Accept-Encoding:
-      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
-      Accept:
-      - "*/*"
-  response:
-    status:
-      code: 200
-      message: OK
-    headers:
-      Cache-Control:
-      - max-age=0, private, must-revalidate
-      Content-Type:
-      - application/json; charset=utf-8
-      Etag:
-      - W/"c1c3df8ae2e6e560c78a2f0e102ad3f5"
-      Nel:
-      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
-      Report-To:
-      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=itR8lt7Q3PkFjY8O7WVNiGZENXLd9f8b%2BfO%2B6oL27lc%3D\u0026sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6\u0026ts=1763224883"}],"max_age":3600}'
-      Reporting-Endpoints:
-      - heroku-nel="https://nel.heroku.com/reports?s=itR8lt7Q3PkFjY8O7WVNiGZENXLd9f8b%2BfO%2B6oL27lc%3D&sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6&ts=1763224883"
-      Server:
-      - Heroku
-      Via:
-      - 1.1 heroku-router
-      X-Request-Id:
-      - 61c7cd32-00c3-d2d9-a761-ed2ab07f8b1f
-      X-Runtime:
-      - '0.005974'
-      Date:
-      - Sat, 15 Nov 2025 16:41:23 GMT
-      Content-Length:
-      - '430'
-    body:
-      encoding: UTF-8
-      string: '{"data":[{"id":"1","type":"user","attributes":{"email":"tayz44@gmail.com","google_id":"101912462697049277959","google_image_url":"https://lh3.googleusercontent.com/a/AGNmyxY8jq2Y2Xu0yJyh--ARjG5om-JB_iwBV06UVibcJQ=s96-c","zip_code":"85296","summary":"Let''s
-        get swoll!!","goal":"Gain Muscle","availability_morning":true,"availability_afternoon":true,"availability_evening":true,"full_name":"Taylor"}}],"meta":{"gym_member_count":1}}'
-  recorded_at: Sat, 15 Nov 2025 16:41:23 GMT
-- request:
-    method: get
-    uri: https://spotme-app-api.herokuapp.com/api/v1/users/1/friendships?yelp_gym_id=BJBXzKYxQAXZKb5W6HrRnA
-    body:
-      encoding: US-ASCII
-      string: ''
-    headers:
-      User-Agent:
-      - Faraday v1.10.4
-      Accept-Encoding:
-      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
-      Accept:
-      - "*/*"
-  response:
-    status:
-      code: 200
-      message: OK
-    headers:
-      Cache-Control:
-      - max-age=0, private, must-revalidate
-      Content-Type:
-      - application/json; charset=utf-8
-      Etag:
-      - W/"8fe32e407a1038ee38753b70e5374b3a"
-      Nel:
-      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
-      Report-To:
-      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=jPYQX93uA5v4GHs7ve2xz84i7%2BSbPuJ8Tsd4onNQ78M%3D\u0026sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6\u0026ts=1763224884"}],"max_age":3600}'
-      Reporting-Endpoints:
-      - heroku-nel="https://nel.heroku.com/reports?s=jPYQX93uA5v4GHs7ve2xz84i7%2BSbPuJ8Tsd4onNQ78M%3D&sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6&ts=1763224884"
-      Server:
-      - Heroku
-      Via:
-      - 1.1 heroku-router
-      X-Request-Id:
-      - cc75d98e-7761-1f4f-28f3-43ad01fcdaf3
-      X-Runtime:
-      - '0.005893'
-      Date:
-      - Sat, 15 Nov 2025 16:41:24 GMT
-      Content-Length:
-      - '11'
-    body:
-      encoding: UTF-8
-      string: '{"data":[]}'
-  recorded_at: Sat, 15 Nov 2025 16:41:24 GMT
-- request:
-    method: get
-    uri: https://spotme-app-api.herokuapp.com/api/v1/users/1/gym_members?yelp_gym_id=BJBXzKYxQAXZKb5W6HrRnA
-    body:
-      encoding: US-ASCII
-      string: ''
-    headers:
-      User-Agent:
-      - Faraday v1.10.4
-      Accept-Encoding:
-      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
-      Accept:
-      - "*/*"
-  response:
-    status:
-      code: 200
-      message: OK
-    headers:
-      Cache-Control:
-      - max-age=0, private, must-revalidate
-      Content-Type:
-      - application/json; charset=utf-8
-      Etag:
-      - W/"8fe32e407a1038ee38753b70e5374b3a"
-      Nel:
-      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
-      Report-To:
-      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=jPYQX93uA5v4GHs7ve2xz84i7%2BSbPuJ8Tsd4onNQ78M%3D\u0026sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6\u0026ts=1763224884"}],"max_age":3600}'
-      Reporting-Endpoints:
-      - heroku-nel="https://nel.heroku.com/reports?s=jPYQX93uA5v4GHs7ve2xz84i7%2BSbPuJ8Tsd4onNQ78M%3D&sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6&ts=1763224884"
-      Server:
-      - Heroku
-      Via:
-      - 1.1 heroku-router
-      X-Request-Id:
-      - 8d0996af-9891-2566-4261-4ca545293d6e
-      X-Runtime:
-      - '0.009202'
-      Date:
-      - Sat, 15 Nov 2025 16:41:24 GMT
-      Content-Length:
-      - '11'
-    body:
-      encoding: UTF-8
-      string: '{"data":[]}'
-  recorded_at: Sat, 15 Nov 2025 16:41:24 GMT
+      string: '{"data":[],"meta":{"gym_member_count":0}}'
+  recorded_at: Tue, 01 Dec 2026 19:47:44 GMT
 recorded_with: VCR 6.3.1

@@ -4,24 +4,6 @@ describe 'edit user profile', type: :feature do
   # See spec/shared_contexts/features/current_user_shared_context.rb for context
   include_context 'logged in as authenticated user'
 
-  let(:user1) do
-    User.new(
-      id: 10,
-      attributes: {
-        email: '123@test.com',
-        full_name: 'Joe Shmoe',
-        google_id: 123,
-        google_image_url: 'pretty face',
-        zip_code: '80227',
-        summary: 'Muy guesta gimnasios',
-        goal: 'Gain Weight',
-        availability_morning: true,
-        availability_afternoon: true,
-        availability_evening: false
-      }
-    )
-  end
-
   let(:user2) do
     User.new(
       id: 20,
@@ -114,7 +96,7 @@ describe 'edit user profile', type: :feature do
         activity: 'Running'
       },
       meta: {
-        friend_name: user1.full_name,
+        friend_name: user.full_name,
         friend_role: 'invited',
         gym_name: 'Planet Fitness',
         yelp_gym_id: 'c2jzsndq8brvn9fbckeec2'
@@ -122,20 +104,22 @@ describe 'edit user profile', type: :feature do
     )
   end
 
+  let(:summary_update) { 'foo' }
+
   let!(:user_blob) do
     {
-      'full_name' => 'Joe Shmoe',
-      'email' => '123@test.com',
-      'zip_code' => '80227',
-      'summary' => 'Joe Mama',
-      'goal' => 'Gain Muscle',
-      'availability_morning' => '1',
-      'availability_afternoon' => '1',
-      'availability_evening' => '0'
+      'full_name' => user.full_name,
+      'email' => user.email,
+      'zip_code' => user.zip_code,
+      'summary' => summary_update,
+      'goal' => user.goal,
+      'availability_morning' => user.availability_morning ? '1' : '0',
+      'availability_afternoon' => user.availability_afternoon ? '1' : '0',
+      'availability_evening' => user.availability_evening ? '1' : '0'
     }
   end
 
-  let(:user_friends) { [user1, user2] }
+  let(:user_friends) { [user, user2] }
   let(:user_gyms) { [gym_membership1, gym_membership2] }
   let(:user_events) { [event1, event2] }
 
@@ -167,7 +151,7 @@ describe 'edit user profile', type: :feature do
     expect(page).to have_field(:summary, with: user.summary.to_s)
     expect(page).to have_field(:goal, with: user.goal.to_s)
 
-    fill_in :summary, with: 'Joe Mama'
+    fill_in :summary, with: summary_update
 
     click_on 'Update Profile'
 

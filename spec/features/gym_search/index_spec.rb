@@ -1,7 +1,7 @@
 require 'rails_helper'
 
 describe 'gyms near me page', :vcr, type: :feature do
-  # See spec/shared_contexts/features/current_user_shared_context.rb for context
+  # NOTE: see spec/shared_contexts/features/current_user_shared_context.rb for implementation
   include_context 'logged in as authenticated user'
 
   before do
@@ -14,24 +14,25 @@ describe 'gyms near me page', :vcr, type: :feature do
     within('#find-gyms') { click_on 'Find Gyms Near Me' }
   end
 
+  let(:gym_id) { 'bptOU_-HW9Fh9ll7liG9Ew' }
+  let(:gym_name) { 'The Club At Crested Butte' }
+
   it 'can find gyms near me', :vcr do
     expect(page).to have_content("Gyms Near My Zip Code: #{user.zip_code}")
-    # save_and_open_page
+    # save_page('/tmp/spotme_dashboard_gym_search.html')
+    # puts page.html
     within '#gyms' do
-      gym_id = 'BJBXzKYxQAXZKb5W6HrRnA'
       within "##{gym_id}" do
-        expect(page).to have_content("Rishi's Community Yoga")
-        expect(page).to have_content('Denver, CO')
-        expect(page).to have_content('(303)')
+        expect(page).to have_content(gym_name)
+        expect(page).to have_content('Crested Butte, CO')
+        expect(page).to have_content('(970)')
         expect(page).to have_content('Active Members')
       end
     end
   end
 
   it 'has a link to each individual gym', :vcr do
-    gym_id = 'BJBXzKYxQAXZKb5W6HrRnA'
     within "##{gym_id}" do
-      gym_name = "Rishi's Community Yoga"
       expect(page).to have_link(gym_name)
       click_on gym_name
     end

@@ -7,7 +7,7 @@ shared_context 'logged in as authenticated user' do
         full_name: 'Joe Shmoe',
         google_id: 789,
         google_image_url: 'pretty face',
-        zip_code: '80227',
+        zip_code: '81230',
         summary: 'Muy guesta gimnasios',
         goal: 'Gain Muscle',
         availability_morning: true,
